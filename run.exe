@@ -1,0 +1,30 @@
+#!/usr/bin/env python3
+"""Playable Ollama-default entrypoint for context-memory-bridge."""
+import os, subprocess, sys, urllib.request, json, pathlib
+
+ROOT = pathlib.Path(__file__).resolve().parent
+SCRIPT = ROOT / "scripts" / "bridge_dump.py"
+OLLAMA_URL = os.environ.get("OLLAMA_HOST", "http://127.0.0.1:11434")
+
+def main():
+    args = sys.argv[1:]
+    if not args or args[0] == "--list":
+        print("context-memory-bridge commands:")
+        print("  ./run.exe --refresh          Harvest MO, SOPs, Master Task List, How/What, and bot context")
+        print("  ./run.exe --scan             Run zero-secret / zero-PII gate")
+        print("  ./run.exe --verify           Verify context-memory-bridge-ledger-1")
+        print("  ./run.exe --read <section>   Read mo|sops|tasks|how|what|context|index|all")
+        print("  ./run.exe --ollama <prompt>  Query local Ollama with HOW-WE-OPERATE + WHAT-IS-OPERATED context")
+        return
+    if args[0] == "--ollama":
+        q = " ".join(args[1:]) or "Summarize how the fleet operates and what is being operated."
+        ctx = (ROOT / "dumps" / "HOW-WE-OPERATE.md").read_text(errors="ignore")[:4000] + "\n\n" + (ROOT / "dumps" / "WHAT-IS-OPERATED.md").read_text(errors="ignore")[:4000]
+        payload = json.dumps({"model": os.environ.get("OLLAMA_MODEL", "qwen2.5:latest"), "prompt": f"Context:\n{ctx}\n\nQuestion: {q}", "stream": False}).encode()
+        req = urllib.request.Request(f"{OLLAMA_URL}/api/generate", data=payload, headers={"Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            print(json.loads(resp.read().decode()).get("response", ""))
+        return
+    sys.exit(subprocess.call([sys.executable, str(SCRIPT)] + args))
+
+if __name__ == "__main__":
+    main()

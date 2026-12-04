@@ -1,0 +1,1004 @@
+{
+  "generated_at": "2026-12-04T00:52:23Z",
+  "hub_master_task_list": "GbotAR0/apps/master-task-list/MASTER-TASK-LIST.md",
+  "bot_tasks": {
+    "agng2-maintainer": {
+      "schema": "biolama.tasks/v1",
+      "app": "agng2-maintainer",
+      "title": "AGNG2 Maintainer",
+      "tagline": "A clean maintainer framework plus a rhizomic pointer to the AGNG2 codebase: reference only, zero shared history.",
+      "ollama": "http://127.0.0.1:11434",
+      "license": "MIT",
+      "steps": [
+        {
+          "id": "step-01",
+          "title": "Read the pointer",
+          "detail": "Load rhizome.json to find the external repository by reference."
+        },
+        {
+          "id": "step-02",
+          "title": "Check health",
+          "detail": "Run the maintained repo's own read/verify steps in its own checkout."
+        },
+        {
+          "id": "step-03",
+          "title": "Chain-verify",
+          "detail": "Compare recorded commit hashes; never merge histories."
+        },
+        {
+          "id": "step-04",
+          "title": "Propose",
+          "detail": "Write proposed fixes as issues or PRs in the maintained repo."
+        },
+        {
+          "id": "step-05",
+          "title": "Log",
+          "detail": "Append the check result to this repo's maintenance log."
+        }
+      ],
+      "open_tasks": [
+        {
+          "id": "oss-01",
+          "title": "Gather first peer-review feedback via Issues",
+          "status": "open"
+        },
+        {
+          "id": "oss-02",
+          "title": "Add a runnable reference implementation",
+          "status": "open"
+        },
+        {
+          "id": "voice-01",
+          "title": "Use ElevenLabs AI (Creator via Chrome, female/male, French/English as specified) for all future videos and podcasts",
+          "status": "active"
+        }
+      ],
+      "voice_policy": {
+        "provider": "ElevenLabs AI",
+        "tier": "Creator",
+        "interface": "Chrome",
+        "voices": [
+          "female",
+          "male"
+        ],
+        "languages": [
+          "French",
+          "English"
+        ],
+        "rule": "Use for all future videos and podcasts as specified"
+      }
+    },
+    "antigod-notgod-rhizombics-podcast": {
+      "schema": "biolama.tasks/v1",
+      "app": "antigod-notgod-rhizombics-podcast",
+      "title": "AntiGod NotGod Rhizombics",
+      "tagline": "Real-Time Tri-Platform Direct Podcast Publishing: Spotify + YouTube + Apple Podcasts independent direct upload, sequential 100\u2192001.",
+      "ollama": "http://127.0.0.1:11434",
+      "license": "MIT",
+      "version": "1.0.0",
+      "updated": "2026-12-03T19:05:00-05:00",
+      "standing_rule": "Real-Time Tri-Platform Direct Podcast Publishing (no Spotify RSS dependency, sequential order)",
+      "tasks": [
+        {
+          "id": "RP-P0-ELEVENLABS",
+          "priority": "P0",
+          "status": "in_progress",
+          "title": "ElevenLabs Creator voice pipeline (FR/EN female & male via Chrome)",
+          "notes": "Owner locked 2026-12-03: use ElevenLabs AI Creator subscription via Chrome on box for all videos & podcasts moving forward (female/male, French or English as specified).",
+          "updated": "2026-12-03"
+        },
+        {
+          "id": "RP-P0",
+          "command": "apple-direct-next",
+          "title": "P0: Apple Podcasts independent direct-upload channel + real-time tri-platform sync (next sequential episode, no Spotify-RSS dependency)",
+          "status": "in_progress",
+          "priority": "P0"
+        },
+        {
+          "id": "RP-PLAN",
+          "command": "podcast-plan",
+          "title": "Plan the next sequential tri-platform publish checklist (Spotify + YouTube + Apple direct upload)",
+          "status": "routine",
+          "priority": "P0"
+        },
+        {
+          "id": "RP-STATUS",
+          "command": "podcast-status",
+          "title": "Summarize per-platform counts for episodes 100-001 and open gates",
+          "status": "routine",
+          "priority": "P1"
+        },
+        {
+          "id": "RP-VOICE",
+          "command": "voice-upgrade-plan",
+          "title": "Plan the <=$10/mo multilingual (incl. French) AI voice upgrade and the remake of the 41 missing MP4s (075-056, 046-026)",
+          "status": "queued",
+          "priority": "P1"
+        }
+      ],
+      "ledger": {
+        "chain_id": "antigod-notgod-rhizombics-podcast-ledger-1",
+        "path": "ledger/cosmos_chain.jsonl",
+        "verify": "python3 ledger/chain_cli.py verify"
+      },
+      "docs": [
+        "SOP.md",
+        "MODUS_OPERANDI.md",
+        "MASTER_TASK_LIST.md",
+        "CHANNELS_AND_LINKS.md",
+        "EPISODES_100_001.md",
+        "PLAYBOOK.md"
+      ],
+      "master_tasks": [
+        {
+          "id": "RP-P0",
+          "title": "Apple Podcasts independent direct-upload channel & real-time tri-platform sync (100\u2192001 sequential, no RSS dependency)",
+          "status": "in_progress",
+          "priority": "P0",
+          "group": "apple-direct"
+        },
+        {
+          "id": "RP-P0a",
+          "title": "Edgar: Apple Podcasters Program enrollment + Apple sign-in (1:1 chat)",
+          "status": "waiting_owner",
+          "priority": "P0",
+          "group": "apple-direct"
+        },
+        {
+          "id": "RP-P0b",
+          "title": "Extract audio from staged video.mp4 locally for Apple",
+          "status": "queued",
+          "priority": "P0",
+          "group": "apple-direct"
+        },
+        {
+          "id": "RP-01",
+          "title": "Spotify show created; 100\u2013076 live (25/100)",
+          "status": "done",
+          "priority": "P1",
+          "group": "rhizombics-100"
+        },
+        {
+          "id": "RP-02",
+          "title": "Spotify 075\u2013001 sequentially (34 staged on box)",
+          "status": "in_progress",
+          "priority": "P1",
+          "group": "rhizombics-100"
+        },
+        {
+          "id": "RP-03",
+          "title": "Locate (Mini ~/tmp/rhizome100 unzip, iCloud zip AGNG-Rhizome-100-Videos-17-Folders.zip) or remake the 41 missing MP4s: 075\u2013056 (20) and 046\u2013026 (21)",
+          "status": "queued",
+          "priority": "P0",
+          "group": "rhizombics-100"
+        },
+        {
+          "id": "RP-04",
+          "title": "YouTube playlist on @Daidalos_Zeus; 100, 099 public",
+          "status": "done",
+          "priority": "P1",
+          "group": "rhizombics-100"
+        },
+        {
+          "id": "RP-05",
+          "title": "YouTube 098\u2013001 via daily 4:00 PM ET routine",
+          "status": "routine",
+          "priority": "P1",
+          "group": "rhizombics-100"
+        },
+        {
+          "id": "RP-06",
+          "title": "Legacy RSS-based Apple draft: untouched, never published",
+          "status": "done",
+          "priority": "P2",
+          "group": "rhizombics-100"
+        },
+        {
+          "id": "RP-07",
+          "title": "Keep EPISODES_100_001.md + state json current after every batch",
+          "status": "routine",
+          "priority": "P1",
+          "group": "rhizombics-100"
+        },
+        {
+          "id": "RP-08",
+          "title": "Decide narration for 075\u2013001: original vs revoice (Ava)",
+          "status": "waiting_owner",
+          "priority": "P2",
+          "group": "rhizombics-100"
+        },
+        {
+          "id": "AP-01",
+          "title": "Standalone repo + ledger VALID + scan CLEAN + SHA256SUMS OK",
+          "status": "done",
+          "priority": "P1",
+          "group": "app-ledger"
+        },
+        {
+          "id": "AP-02",
+          "title": "Hub folder GbotAR0/apps/antigod-notgod-rhizombics-podcast/ staged",
+          "status": "done",
+          "priority": "P1",
+          "group": "app-ledger"
+        },
+        {
+          "id": "AP-03",
+          "title": "Create GitHub repo de0la0cruz/antigod-notgod-rhizombics-podcast and push (needs Edgar OK)",
+          "status": "waiting_owner",
+          "priority": "P1",
+          "group": "app-ledger"
+        },
+        {
+          "id": "AP-04",
+          "title": "Wire RHIZOME-BRIDGE.json + registry; sync 4 hosts + iCloud (GbotAR0 \u00b7 Agentastic Relay)",
+          "status": "queued",
+          "priority": "P1",
+          "group": "app-ledger"
+        },
+        {
+          "id": "RP-09",
+          "title": "Voice quality upgrade: multilingual AI voice (including French) at <= $10/month; local/free options first (edge-tts, open-source local TTS), compare, sample, then Edgar approves any spend",
+          "status": "queued",
+          "priority": "P1",
+          "group": "rhizombics-100"
+        },
+        {
+          "id": "RP-10",
+          "title": "Tooling policy: use local Ollama, Grok TUI and Cursor as much as possible for planning, scripting, remakes and checks",
+          "status": "routine",
+          "priority": "P1",
+          "group": "rhizombics-100"
+        }
+      ],
+      "tooling_policy": "Use local Ollama, Grok TUI and Cursor as much as possible; cloud/paid only with Edgar's approval."
+    },
+    "email-calendar-ops": {
+      "schema": "biolama.tasks/v1",
+      "app": "email-calendar-ops",
+      "title": "Email & Calendar Operations",
+      "tagline": "Four-day mail triage, USPS bank-mail tracker, non-overlapping Apple Calendar, T\u22125 reminders, T\u221260 Zoom chaser.",
+      "ollama": "http://127.0.0.1:11434",
+      "license": "MIT",
+      "timezone": "America/Detroit",
+      "steps": [
+        {
+          "id": "step-01",
+          "title": "Four-day Gmail triage",
+          "detail": "Sweep the last 4 days of Gmail. Reply to every unanswered job inquiry and scheduling email."
+        },
+        {
+          "id": "step-02",
+          "title": "Four-day iCloud Mail triage",
+          "detail": "Same 4-day unanswered rule on iCloud Mail."
+        },
+        {
+          "id": "step-03",
+          "title": "LinkedIn and job-portal responses",
+          "detail": "Reply inside the portal when the notification email is non-repliable."
+        },
+        {
+          "id": "step-04",
+          "title": "USPS Informed Delivery \u2014 Huntington category",
+          "detail": "Track expected vs arrived financial-institution mail. No account numbers or street images in git."
+        },
+        {
+          "id": "step-05",
+          "title": "Non-overlapping Apple Calendar (3\u20134 weeks)",
+          "detail": "Book without overlaps. Honor Tue/Thu 6\u20137 PM ET. Send Edgar the calendar/meeting link for every meeting created."
+        },
+        {
+          "id": "step-06",
+          "title": "Apple Reminder at T\u22125 minutes",
+          "detail": "One reminder five minutes before every live meeting. Overrides the older 1-hour reminder rule."
+        },
+        {
+          "id": "step-07",
+          "title": "Zoom-link chaser at T\u221260",
+          "detail": "Chase continuously. Delete and notify if a video meeting still lacks a Zoom link 1 hour before start. Phone interviews where the employer calls you are exempt."
+        },
+        {
+          "id": "step-08",
+          "title": "Public-repo hygiene",
+          "detail": "Run append-task.js --check and scripts/secret-scan.sh. Commit write-forward only."
+        },
+        {
+          "id": "step-09",
+          "title": "run.exe play launcher",
+          "detail": "POSIX bash run.exe at the app root and at every nested sub-app. --list, --help, and direct plays via local Ollama Qwen."
+        },
+        {
+          "id": "step-10",
+          "title": "Discernment-update",
+          "detail": "scripts/discern-update.js classifies every chat prompt/response (Discerner 127.0.0.1:8795 or Ollama 127.0.0.1:11434) before write-forward updates."
+        }
+      ],
+      "open_tasks": [
+        {
+          "id": "oss-01",
+          "title": "Gather first peer-review feedback via Issues",
+          "status": "open"
+        },
+        {
+          "id": "oss-02",
+          "title": "Wire live mail/calendar adapters behind git-ignored config.local.json",
+          "status": "open"
+        }
+      ]
+    },
+    "fotos-fam": {
+      "schema": "biolama.tasks/v1",
+      "app": "fotos-fam",
+      "title": "Fotos - Fam",
+      "tagline": "A generic, privacy-first family photo & art workflow: pick, never repeat, approve, send.",
+      "ollama": "http://127.0.0.1:11434",
+      "license": "MIT",
+      "steps": [
+        {
+          "id": "step-01",
+          "title": "Point at a local library",
+          "detail": "Configure a local media folder path in a private, git-ignored config."
+        },
+        {
+          "id": "step-02",
+          "title": "Pick an unused item",
+          "detail": "Choose an image whose hash is not in the used-ledger (never repeat)."
+        },
+        {
+          "id": "step-03",
+          "title": "Preview",
+          "detail": "Show the pick to the owner for approval."
+        },
+        {
+          "id": "step-04",
+          "title": "Send only on approval",
+          "detail": "Hand the owner a ready-to-send draft; the framework itself sends nothing."
+        },
+        {
+          "id": "step-05",
+          "title": "Record the hash",
+          "detail": "Append the image hash (not the image, not a name) to the used-ledger."
+        }
+      ],
+      "open_tasks": [
+        {
+          "id": "oss-01",
+          "title": "Gather first peer-review feedback via Issues",
+          "status": "open"
+        },
+        {
+          "id": "oss-02",
+          "title": "Add a runnable reference implementation",
+          "status": "open"
+        }
+      ],
+      "standing_rules": [
+        {
+          "id": "voice-01",
+          "title": "ElevenLabs AI voiceovers",
+          "detail": "All future video and podcast voiceovers use ElevenLabs AI (Creator-tier subscription, accessed via Chrome) with French or English, female or male voices as specified per project."
+        }
+      ]
+    },
+    "gbotq1-queue-manager": {
+      "schema": "biolama.tasks/v1",
+      "app": "gbotq1-queue-manager",
+      "title": "GbotQ1 \u00b7 Queue Manager",
+      "tagline": "A read-only planner that tracks parallel work lanes, spots backed-up tails, and posts a Queue & Tail Board.",
+      "ollama": "http://127.0.0.1:11434",
+      "license": "MIT",
+      "steps": [
+        {
+          "id": "step-01",
+          "title": "Read lanes",
+          "detail": "Collect every active lane with owner, start time and last heartbeat."
+        },
+        {
+          "id": "step-02",
+          "title": "Rank the queue",
+          "detail": "Order open work by priority, then by age; cap active lanes at 4\u20136."
+        },
+        {
+          "id": "step-03",
+          "title": "Find tails",
+          "detail": "Mark any lane with no heartbeat for 15+ minutes as a backed-up tail."
+        },
+        {
+          "id": "step-04",
+          "title": "Propose a work-steal",
+          "detail": "Suggest moving a tail to an idle worker; record the proposal, never execute it."
+        },
+        {
+          "id": "step-05",
+          "title": "Post the board",
+          "detail": "Publish a Queue & Tail Board: running, queued, tails, steals."
+        }
+      ],
+      "open_tasks": [
+        {
+          "id": "oss-01",
+          "title": "Gather first peer-review feedback via Issues",
+          "status": "open"
+        },
+        {
+          "id": "oss-02",
+          "title": "Add a runnable reference implementation",
+          "status": "open"
+        }
+      ]
+    },
+    "gbots1-status-monitor": {
+      "schema": "biolama.tasks/v1",
+      "app": "gbots1-status-monitor",
+      "title": "GbotS1 \u00b7 Status Monitor",
+      "tagline": "A strictly read-only observer that turns multi-host job status into a live status board.",
+      "ollama": "http://127.0.0.1:11434",
+      "license": "MIT",
+      "steps": [
+        {
+          "id": "step-01",
+          "title": "Enumerate hosts",
+          "detail": "List every host with reachability, free disk and load."
+        },
+        {
+          "id": "step-02",
+          "title": "Enumerate jobs",
+          "detail": "List running, finished and failed jobs per host."
+        },
+        {
+          "id": "step-03",
+          "title": "Check thresholds",
+          "detail": "Flag disk below floor, stale heartbeats, and failed jobs."
+        },
+        {
+          "id": "step-04",
+          "title": "Render the board",
+          "detail": "Produce a status board: one card per host, one row per job."
+        },
+        {
+          "id": "step-05",
+          "title": "Hand off",
+          "detail": "Send flags to the executor lane; the monitor itself changes nothing."
+        }
+      ],
+      "open_tasks": [
+        {
+          "id": "oss-01",
+          "title": "Gather first peer-review feedback via Issues",
+          "status": "open"
+        },
+        {
+          "id": "oss-02",
+          "title": "Add a runnable reference implementation",
+          "status": "open"
+        }
+      ]
+    },
+    "latest-in-ai": {
+      "schema": "biolama.tasks/v1",
+      "app": "latest-in-ai",
+      "title": "Latest in AI",
+      "tagline": "A primary-source tracker for frontier AI labs: hunt, critique, search, ship.",
+      "ollama": "http://127.0.0.1:11434",
+      "license": "MIT",
+      "steps": [
+        {
+          "id": "step-01",
+          "title": "Morning hunt",
+          "detail": "Scan the source list for anything new since the last run."
+        },
+        {
+          "id": "step-02",
+          "title": "Primary only",
+          "detail": "Keep items with a primary source link; drop rumours and reposts."
+        },
+        {
+          "id": "step-03",
+          "title": "Critic pass",
+          "detail": "Summarise each item in two lines and rate its significance 1\u20135."
+        },
+        {
+          "id": "step-04",
+          "title": "Search",
+          "detail": "Answer follow-up questions from the collected sources only."
+        },
+        {
+          "id": "step-05",
+          "title": "Ship",
+          "detail": "Prepare the digest; publish only after the owner approves."
+        }
+      ],
+      "open_tasks": [
+        {
+          "id": "oss-01",
+          "title": "Gather first peer-review feedback via Issues",
+          "status": "open"
+        },
+        {
+          "id": "oss-02",
+          "title": "Add a runnable reference implementation",
+          "status": "open"
+        },
+        {
+          "id": "rhizombics-100",
+          "title": "AntiGod NotGod Rhizombics 100-episode podcast rollout (YouTube, Spotify, Apple)",
+          "status": "in_progress"
+        },
+        {
+          "id": "social-rollout",
+          "title": "Post-podcast social rollout to all lanes with posted/not-posted manifest",
+          "status": "queued"
+        }
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-03T16:05:00-05:00",
+      "ledger": {
+        "chain_id": "latest-in-ai-ledger-1",
+        "path": "ledger/cosmos_chain.jsonl",
+        "verify": "python3 ledger/chain_cli.py verify"
+      },
+      "docs": [
+        "MODUS_OPERANDI.md",
+        "SOP.md",
+        "SOURCES.md",
+        "CONTEXT_DUMP.md",
+        "MASTER_TASK_LIST.md",
+        "podcasts/rhizombics/MASTER_TASK_LIST.md"
+      ],
+      "scope": {
+        "in": [
+          "OpenAI/Codex",
+          "xAI/Grok",
+          "Mistral/Vibe",
+          "Cursor"
+        ],
+        "omitted": [
+          "Anthropic/Claude (may return later as ancillary helper)"
+        ]
+      },
+      "master_tasks": [
+        {
+          "id": "RZ-01",
+          "title": "Spotify show created; 100\u2013076 live (25/100); RSS active",
+          "status": "done",
+          "group": "rhizombics-100"
+        },
+        {
+          "id": "RZ-02",
+          "title": "Spotify 075\u2013001 (34 staged on box: 055\u2013047, 025\u2013001)",
+          "status": "in_progress",
+          "group": "rhizombics-100"
+        },
+        {
+          "id": "RZ-03",
+          "title": "Pull 41 missing MP4s (075\u2013056, 046\u2013026) from the Mini",
+          "status": "queued",
+          "group": "rhizombics-100"
+        },
+        {
+          "id": "RZ-04",
+          "title": "Decide narration for 075\u2013001: original vs. revoice (Ava)",
+          "status": "waiting_owner",
+          "group": "rhizombics-100"
+        },
+        {
+          "id": "RZ-05",
+          "title": "YouTube Podcast playlist on `@Daidalos_Zeus`; 100, 099 public",
+          "status": "done",
+          "group": "rhizombics-100"
+        },
+        {
+          "id": "RZ-06",
+          "title": "YouTube 098\u2013001 via daily 4:00 PM ET routine (self-removes at 100/100)",
+          "status": "routine",
+          "group": "rhizombics-100"
+        },
+        {
+          "id": "RZ-07",
+          "title": "Apple Podcasts Connect draft created; Content Rights saved",
+          "status": "done",
+          "group": "rhizombics-100"
+        },
+        {
+          "id": "RZ-08",
+          "title": "Decide Apple-only shuffled RSS (random order, 100 first) vs. Spotify RSS as-is",
+          "status": "waiting_owner",
+          "group": "rhizombics-100"
+        },
+        {
+          "id": "RZ-09",
+          "title": "Click Publish on Apple once processing finishes; confirm all 100 present",
+          "status": "blocked (Apple processing)",
+          "group": "rhizombics-100"
+        },
+        {
+          "id": "RZ-10",
+          "title": "Follow/favorite the show: Spotify followed; YouTube owned; Apple after Publish",
+          "status": "in_progress",
+          "group": "rhizombics-100"
+        },
+        {
+          "id": "RZ-11",
+          "title": "Docs folder `podcasts/rhizombics/` committed (`50b1fc0`)",
+          "status": "done",
+          "group": "rhizombics-100"
+        },
+        {
+          "id": "SO-01",
+          "title": "Lift the social-posting hold (approved by Edgar Dec 3)",
+          "status": "queued",
+          "group": "social-rollout"
+        },
+        {
+          "id": "SO-02",
+          "title": "IG `@edgar.dela.cruz`: sign-in / device approval (Edgar, 1:1 chat)",
+          "status": "waiting_owner",
+          "group": "social-rollout"
+        },
+        {
+          "id": "SO-03",
+          "title": "Threads `@pure_atheologist`: post the held Bieber video",
+          "status": "queued",
+          "group": "social-rollout"
+        },
+        {
+          "id": "SO-04",
+          "title": "Rhizome 075\u2013001 on X, Facebook, IG \u00d72, Bluesky, YouTube, Threads",
+          "status": "queued",
+          "group": "social-rollout"
+        },
+        {
+          "id": "SO-05",
+          "title": "Reconnect Buffer IG `@pure_atheologist` (Chrome fallback meanwhile)",
+          "status": "waiting_owner",
+          "group": "social-rollout"
+        },
+        {
+          "id": "SO-06",
+          "title": "New series: track every episode/post in the manifest below",
+          "status": "queued",
+          "group": "social-rollout"
+        },
+        {
+          "id": "SO-07",
+          "title": "Keep the posted / not-posted manifest current after every post",
+          "status": "routine",
+          "group": "social-rollout"
+        },
+        {
+          "id": "FA-01",
+          "title": "Wednesday 4:52 AM ET full look (OpenAI/Codex, xAI/Grok, Mistral/Vibe, Cursor)",
+          "status": "routine",
+          "group": "frontier-hunt"
+        },
+        {
+          "id": "FA-02",
+          "title": "Tuesday 4:00 PM ET app search + offline app rebuild",
+          "status": "routine",
+          "group": "frontier-hunt"
+        },
+        {
+          "id": "FA-03",
+          "title": "Keep Claude/Anthropic omitted (may return as ancillary helper)",
+          "status": "done (standing rule)",
+          "group": "frontier-hunt"
+        },
+        {
+          "id": "FA-04",
+          "title": "Nov 25 Studio + Mini APPLY gap items: per-host receipts via GbotAR0 / REGEX",
+          "status": "waiting (hosts)",
+          "group": "frontier-hunt"
+        },
+        {
+          "id": "AP-01",
+          "title": "MODUS_OPERANDI, SOP, SOURCES, CONTEXT_DUMP, MASTER_TASK_LIST",
+          "status": "done",
+          "group": "app-ledger"
+        },
+        {
+          "id": "AP-02",
+          "title": "Cosmos hash-chain ledger `latest-in-ai-ledger-1` + `chain_cli.py verify` = VALID",
+          "status": "done",
+          "group": "app-ledger"
+        },
+        {
+          "id": "AP-03",
+          "title": "`app.py`, `PLAY.html`, `app.manifest.json`, `SHA256SUMS`",
+          "status": "done",
+          "group": "app-ledger"
+        },
+        {
+          "id": "AP-04",
+          "title": "Push to `de0la0cruz/latest-in-ai` `main`",
+          "status": "done",
+          "group": "app-ledger"
+        },
+        {
+          "id": "AP-05",
+          "title": "Hub pointer `GbotAR0/apps/latest-in-ai/` updated",
+          "status": "done",
+          "group": "app-ledger"
+        },
+        {
+          "id": "AP-06",
+          "title": "Mirror to Studio, box, Mini, Air and verify",
+          "status": "done (see ledger `mirror_sync`)",
+          "group": "app-ledger"
+        },
+        {
+          "id": "AP-07",
+          "title": "Add rollout to `GbotAR0/apps/master-task-list`",
+          "status": "queued",
+          "group": "app-ledger"
+        }
+      ]
+    },
+    "pornotheologist": {
+      "schema": "biolama.tasks/v1",
+      "app": "pornotheologist",
+      "title": "Pornotheologist",
+      "tagline": "A social-media reading, tracking and long-form drafting framework that never publishes without the owner's explicit OK.",
+      "ollama": "http://127.0.0.1:11434",
+      "license": "MIT",
+      "steps": [
+        {
+          "id": "step-01",
+          "title": "Read",
+          "detail": "Pull public posts and mentions for the configured account."
+        },
+        {
+          "id": "step-02",
+          "title": "Track",
+          "detail": "Log threads worth a response in the tracking ledger."
+        },
+        {
+          "id": "step-03",
+          "title": "Draft long-form",
+          "detail": "Write a standalone post, then overflow into a thread if needed."
+        },
+        {
+          "id": "step-04",
+          "title": "Hand off",
+          "detail": "Give the owner an intent link; never post or reply directly."
+        },
+        {
+          "id": "step-05",
+          "title": "Record",
+          "detail": "Append the outcome after the owner acts."
+        }
+      ],
+      "open_tasks": [
+        {
+          "id": "oss-01",
+          "title": "Gather first peer-review feedback via Issues",
+          "status": "open"
+        },
+        {
+          "id": "oss-02",
+          "title": "Add a runnable reference implementation",
+          "status": "done",
+          "note": "runner/run.py + discern.py + ledger/cosmos_ledger.py"
+        },
+        {
+          "id": "gm-066",
+          "title": "GM-066 Pornotheology-is-dead: French MP3 + animated George Condo sketch video",
+          "status": "in_progress"
+        },
+        {
+          "id": "growth",
+          "title": "Daily @pornotheologist growth & audience brief",
+          "status": "routine"
+        },
+        {
+          "id": "cross-platform",
+          "title": "Cross-platform staging & native sign-in handoffs",
+          "status": "waiting_owner"
+        },
+        {
+          "id": "ledger",
+          "title": "4-host parity & double-ledger bridge",
+          "status": "in_progress"
+        },
+        {
+          "id": "voice",
+          "title": "ElevenLabs Creator voice pipeline (via Chrome) for all video/podcast voices",
+          "status": "in_progress"
+        }
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-03T19:55:00-05:00",
+      "master_tasks": [
+        {
+          "id": "GM-01",
+          "group": "gm-066",
+          "status": "done",
+          "title": "French script"
+        },
+        {
+          "id": "GM-02",
+          "group": "gm-066",
+          "status": "in_progress",
+          "title": "French narration MP3 (~7 min)"
+        },
+        {
+          "id": "GM-03",
+          "group": "gm-066",
+          "status": "in_progress",
+          "title": "Animated George Condo sketch video, full narration length"
+        },
+        {
+          "id": "GM-04",
+          "group": "gm-066",
+          "status": "in_progress",
+          "title": "Per-platform captions + podcast metadata"
+        },
+        {
+          "id": "GM-05",
+          "group": "gm-066",
+          "status": "waiting_owner",
+          "title": "Owner review + explicit publish OK per platform"
+        },
+        {
+          "id": "GM-06",
+          "group": "gm-066",
+          "status": "queued",
+          "title": "Publish to YouTube Podcasts, Spotify, Apple after OK"
+        },
+        {
+          "id": "GR-01",
+          "group": "growth",
+          "status": "routine",
+          "title": "Weekday ~9:00 AM ET growth & audience brief"
+        },
+        {
+          "id": "GR-02",
+          "group": "growth",
+          "status": "queued",
+          "title": "First baseline snapshot (private)"
+        },
+        {
+          "id": "GR-03",
+          "group": "growth",
+          "status": "waiting_owner",
+          "title": "Confirm weekends / hour"
+        },
+        {
+          "id": "XP-01",
+          "group": "cross-platform",
+          "status": "in_progress",
+          "title": "Per-platform staging templates"
+        },
+        {
+          "id": "XP-02",
+          "group": "cross-platform",
+          "status": "waiting_owner",
+          "title": "Native sign-ins (owner, 1:1 chat)"
+        },
+        {
+          "id": "XP-03",
+          "group": "cross-platform",
+          "status": "deprioritized",
+          "title": "Truth Social"
+        },
+        {
+          "id": "AP-01",
+          "group": "app",
+          "status": "done",
+          "title": "Knowledge tree docs"
+        },
+        {
+          "id": "AP-02",
+          "group": "app",
+          "status": "done",
+          "title": "discern.py discerner agent"
+        },
+        {
+          "id": "AP-03",
+          "group": "app",
+          "status": "done",
+          "title": "run.exe launcher + runner/run.py"
+        },
+        {
+          "id": "AP-04",
+          "group": "app",
+          "status": "queued",
+          "title": "Push to origin main"
+        },
+        {
+          "id": "LG-01",
+          "group": "ledger",
+          "status": "done",
+          "title": "pornotheologist-ledger-1 genesis + blocks, VALID"
+        },
+        {
+          "id": "LG-02",
+          "group": "ledger",
+          "status": "done",
+          "title": "RHIZOME_BRIDGE.json"
+        },
+        {
+          "id": "LG-03",
+          "group": "ledger",
+          "status": "in_progress",
+          "title": "Hub pointer files (GbotAR0 commits)"
+        },
+        {
+          "id": "LG-04",
+          "group": "ledger",
+          "status": "queued",
+          "title": "Mirror to Studio, Mini, Air + verify"
+        },
+        {
+          "id": "VO-01",
+          "group": "voice",
+          "status": "done",
+          "title": "Standing rule: ElevenLabs Creator via Chrome for all voices (SOP-09)"
+        },
+        {
+          "id": "VO-02",
+          "group": "voice",
+          "status": "waiting_owner",
+          "title": "Owner ElevenLabs/Chrome sign-in (1:1 chat only)"
+        },
+        {
+          "id": "VO-03",
+          "group": "voice",
+          "status": "queued",
+          "title": "Re-voice GM-066 v2 dialogue in ElevenLabs; rebuild MP3 + video audio"
+        },
+        {
+          "id": "VO-04",
+          "group": "voice",
+          "status": "in_progress",
+          "title": "Integrate rule across all apps/hosts"
+        }
+      ]
+    },
+    "regex-bot": {
+      "schema": "biolama.tasks/v1",
+      "app": "regex-bot",
+      "title": "REGEX",
+      "tagline": "A write-forward corpus custodian: an append-only writing pen that checks with a coordinating lens before any external act.",
+      "ollama": "http://127.0.0.1:11434",
+      "license": "MIT",
+      "steps": [
+        {
+          "id": "step-01",
+          "title": "Open the ledger",
+          "detail": "Load the corpus manifest and its SHA-256 list."
+        },
+        {
+          "id": "step-02",
+          "title": "Append only",
+          "detail": "Add new entries as new files; never edit or delete existing ones."
+        },
+        {
+          "id": "step-03",
+          "title": "Verify",
+          "detail": "Re-hash the corpus and compare with the manifest."
+        },
+        {
+          "id": "step-04",
+          "title": "Summon the lens",
+          "detail": "Before any external act, request a go/no-go from the coordinator."
+        },
+        {
+          "id": "step-05",
+          "title": "Seal",
+          "detail": "Write a new manifest version and commit."
+        }
+      ],
+      "open_tasks": [
+        {
+          "id": "oss-01",
+          "title": "Gather first peer-review feedback via Issues",
+          "status": "open"
+        },
+        {
+          "id": "oss-02",
+          "title": "Add a runnable reference implementation",
+          "status": "open"
+        }
+      ]
+    }
+  }
+}

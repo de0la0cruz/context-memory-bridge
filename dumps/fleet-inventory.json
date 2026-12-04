@@ -1,0 +1,289 @@
+{
+  "generated_at": "2026-12-04T00:52:23Z",
+  "gbotar0_head": "0f5d6b6",
+  "gbotar0_apps_count": 21,
+  "gbotar0_apps": [
+    "agng2-maintainer",
+    "antigod-notgod-rhizombics-podcast",
+    "claude-backend-bridge",
+    "email-calendar-ops",
+    "fotos-fam",
+    "four-host-ops",
+    "gbot-s1-status-monitor",
+    "gbotq1-queue-manager",
+    "github-security-sync",
+    "icloud-sync-app",
+    "latest-in-ai",
+    "master-task-list",
+    "memory-archive",
+    "podcast-weekly-ai",
+    "pornotheologist",
+    "publishing-skeleton",
+    "regex",
+    "room-playcard",
+    "social-posting",
+    "status-and-queues",
+    "voice-live-transcript"
+  ],
+  "bot_repos_count": 11,
+  "bot_repos": [
+    {
+      "name": "agng2-maintainer",
+      "github_url": "https://github.com/de0la0cruz/agng2-maintainer",
+      "head": "bdd4011",
+      "ledger": {
+        "chain_id": "agng2-maintainer-ledger-1",
+        "height": 3,
+        "blocks": 4,
+        "tip": "f90a93baaa3b"
+      },
+      "playcard": null
+    },
+    {
+      "name": "antigod-notgod-rhizombics-podcast",
+      "github_url": "https://github.com/de0la0cruz/antigod-notgod-rhizombics-podcast",
+      "head": "32402b5",
+      "ledger": {
+        "chain_id": "antigod-notgod-rhizombics-podcast-ledger-1",
+        "height": 3,
+        "blocks": 4,
+        "tip": "b4aa465f9e64"
+      },
+      "playcard": {
+        "bot": "AntiGod NotGod Rhizombics",
+        "owner_commands": 3,
+        "bot_commands": 3
+      }
+    },
+    {
+      "name": "context-memory-bridge",
+      "github_url": "https://github.com/de0la0cruz/context-memory-bridge",
+      "head": "no-git",
+      "ledger": {
+        "chain_id": "context-memory-bridge-ledger-1",
+        "height": 1,
+        "blocks": 2,
+        "tip": "b10dc6e8e76b"
+      },
+      "playcard": {
+        "bot": "GbotAR0 \u00b7 Agentastic Relay",
+        "owner_commands": 3,
+        "bot_commands": 4
+      }
+    },
+    {
+      "name": "email-calendar-ops",
+      "github_url": "https://github.com/de0la0cruz/email-calendar-ops",
+      "head": "2174e9c",
+      "ledger": {
+        "chain_id": "email-calendar-ops-ledger-1",
+        "height": 1,
+        "blocks": 2,
+        "tip": "57c39250e999"
+      },
+      "playcard": {
+        "bot": "EMAIL",
+        "owner_commands": 3,
+        "bot_commands": 16
+      }
+    },
+    {
+      "name": "fotos-fam",
+      "github_url": "https://github.com/de0la0cruz/fotos-fam",
+      "head": "9ea16be",
+      "ledger": {
+        "chain_id": "fotos-fam-ledger-1",
+        "height": 1,
+        "blocks": 2,
+        "tip": "41eab96a864c"
+      },
+      "playcard": {
+        "bot": "Fotos - Fam",
+        "owner_commands": 3,
+        "bot_commands": 7
+      }
+    },
+    {
+      "name": "gbotq1-queue-manager",
+      "github_url": "https://github.com/de0la0cruz/gbotq1-queue-manager",
+      "head": "d06fa61",
+      "ledger": {
+        "chain_id": "gbotq1-queue-manager-ledger-1",
+        "height": 1,
+        "blocks": 2,
+        "tip": "faf684bab1ff"
+      },
+      "playcard": null
+    },
+    {
+      "name": "gbots1-status-monitor",
+      "github_url": "https://github.com/de0la0cruz/gbots1-status-monitor",
+      "head": "e3cbeb0",
+      "ledger": {
+        "chain_id": "gbots1-status-monitor-ledger-1",
+        "height": 1,
+        "blocks": 2,
+        "tip": "45506c208c8c"
+      },
+      "playcard": null
+    },
+    {
+      "name": "latest-in-ai",
+      "github_url": "https://github.com/de0la0cruz/latest-in-ai",
+      "head": "3fc5afc",
+      "ledger": {
+        "chain_id": "latest-in-ai-ledger-1",
+        "height": 13,
+        "blocks": 14,
+        "tip": "eefe3102f694"
+      },
+      "playcard": null
+    },
+    {
+      "name": "pornotheologist",
+      "github_url": "https://github.com/de0la0cruz/pornotheologist",
+      "head": "09d1cac",
+      "ledger": {
+        "chain_id": "pornotheologist-ledger-1",
+        "height": 6,
+        "blocks": 7,
+        "tip": "0db55dc436d3"
+      },
+      "playcard": {
+        "bot": "pornotheologist",
+        "owner_commands": 3,
+        "bot_commands": 8
+      }
+    },
+    {
+      "name": "regex-bot",
+      "github_url": "https://github.com/de0la0cruz/regex-bot",
+      "head": "afe5d75",
+      "ledger": {
+        "chain_id": "regex-bot",
+        "height": 1,
+        "blocks": 2,
+        "tip": "3d57992571ef"
+      },
+      "playcard": {
+        "bot": "REGEX",
+        "owner_commands": 3,
+        "bot_commands": 4
+      }
+    },
+    {
+      "name": "voice-memo-bot",
+      "github_url": "https://github.com/de0la0cruz/voice-memo-bot",
+      "head": "2686ef5",
+      "ledger": {
+        "chain_id": "voice-memo-bot-ledger-1",
+        "height": 3,
+        "blocks": 4,
+        "tip": "4ff813e7b6c0"
+      },
+      "playcard": {
+        "bot": "Voice Memo Bot",
+        "owner_commands": 3,
+        "bot_commands": 18
+      }
+    }
+  ],
+  "bot_lanes": [
+    {
+      "name": "GbotAR0 \u00b7 Agentastic Relay",
+      "role": "Executive Grok Bot operative hub & relay across 4 hosts, GitHub push/sync, RHIZOME-BRIDGE, Olympus, and iCloud delta-sync"
+    },
+    {
+      "name": "GbotS1 \u00b7 Status Monitor",
+      "role": "Read-only live status observer and Library Page status board maintainer"
+    },
+    {
+      "name": "GbotQ1 \u00b7 Queue Manager",
+      "role": "Read-only task-queue manager (4-6 concurrent workstream cap, parallelism/sequentialism/work-stealing)"
+    },
+    {
+      "name": "REGEX (GbotR1)",
+      "role": "CERG-R(ASe)LDLOMLAN stewardship & WRITE_FORWARD pen on Mini"
+    },
+    {
+      "name": "AGNG2 Maintainer",
+      "role": "Canonical private AGNG2 repo maintainer (4-host PARITY, agng2-ledger-1) + public agng2-maintainer pointer"
+    },
+    {
+      "name": "Latest in AI (GbotL1)",
+      "role": "Primary-source frontier AI tracker + antigod-notgod-rhizombics-podcast"
+    },
+    {
+      "name": "pornotheologist",
+      "role": "Social media bot for X @pornotheologist (public reads, long-form drafts, never posts unasked)"
+    },
+    {
+      "name": "Voice Memo Bot",
+      "role": "Dedicated voice-memo & video posting lane (voice-memo-bot + edgars-life-feed across 8 platforms)"
+    },
+    {
+      "name": "EMAIL",
+      "role": "Email & calendar operations lane (apps/email-calendar-ops)"
+    },
+    {
+      "name": "Fotos - Fam",
+      "role": "Family photo/art SOPs (Pap-SOP, Erick-SOP, Mom-SOP) + fotos-fam repo"
+    },
+    {
+      "name": "Private Family Lane",
+      "role": "Private lane (strictly private boundary; excluded from public GitHub dumps)"
+    }
+  ],
+  "group_chats": [
+    {
+      "name": "Room 1 (Ops & Publishing)",
+      "members": [
+        "GbotAR0",
+        "EMAIL",
+        "Voice Memo Bot",
+        "GbotQ1",
+        "GbotS1",
+        "AGNG2 Maintainer"
+      ]
+    },
+    {
+      "name": "Room 2 (Core Relay & Social)",
+      "members": [
+        "GbotAR0",
+        "Latest in AI",
+        "AGNG2 Maintainer",
+        "REGEX",
+        "pornotheologist",
+        "Fotos - Fam"
+      ]
+    },
+    {
+      "name": "Room 3 (Fleet Coordination)",
+      "members": [
+        "GbotAR0",
+        "GbotS1",
+        "GbotQ1",
+        "REGEX",
+        "Fotos - Fam",
+        "Private Family Lane"
+      ]
+    },
+    {
+      "name": "Room 4 (Relay + REGEX)",
+      "members": [
+        "GbotAR0",
+        "REGEX"
+      ]
+    },
+    {
+      "name": "Room 5 (AI + Relay + REGEX)",
+      "members": [
+        "Latest in AI",
+        "GbotAR0",
+        "REGEX"
+      ]
+    }
+  ],
+  "hub_index_count": 9,
+  "chaucer_present": true
+}

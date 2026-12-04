@@ -1,0 +1,58 @@
+{
+  "schema": "gbotar0.context-memory-bridge/v1",
+  "generated_at": "2026-12-04T00:52:23Z",
+  "repo": "https://github.com/de0la0cruz/context-memory-bridge",
+  "raw_base": "https://raw.githubusercontent.com/de0la0cruz/context-memory-bridge/main/dumps/",
+  "dumps": {
+    "BOT-AND-ROOM-CONTEXT.md": {
+      "bytes": 39653,
+      "sha256": "adef13cf8506754317bcc4c74fcbbe5680a26eac36e34d9d7da9a30b7e02402a",
+      "raw_url": "https://raw.githubusercontent.com/de0la0cruz/context-memory-bridge/main/dumps/BOT-AND-ROOM-CONTEXT.md"
+    },
+    "HOW-WE-OPERATE.md": {
+      "bytes": 2285,
+      "sha256": "380305587b5df0180eca2f4576f6c7e18d54de602eef730290a853a71e4575db",
+      "raw_url": "https://raw.githubusercontent.com/de0la0cruz/context-memory-bridge/main/dumps/HOW-WE-OPERATE.md"
+    },
+    "MASTER-TASK-LIST-UNIFIED.md": {
+      "bytes": 40592,
+      "sha256": "5682e0faf7c0ccc7fbbf72c550e75d27747b63806104909711a8315d9322abc5",
+      "raw_url": "https://raw.githubusercontent.com/de0la0cruz/context-memory-bridge/main/dumps/MASTER-TASK-LIST-UNIFIED.md"
+    },
+    "MODUS-OPERANDI-UNIFIED.md": {
+      "bytes": 45790,
+      "sha256": "1cc1896adba092a233e71927490a304acc0987e82ae7c2b3554511a5e369354c",
+      "raw_url": "https://raw.githubusercontent.com/de0la0cruz/context-memory-bridge/main/dumps/MODUS-OPERANDI-UNIFIED.md"
+    },
+    "SOPS-UNIFIED.md": {
+      "bytes": 79167,
+      "sha256": "2ede283c03c5ae510a327fd7677b22d7c880e608a78d33c1f2dda8affb28b436",
+      "raw_url": "https://raw.githubusercontent.com/de0la0cruz/context-memory-bridge/main/dumps/SOPS-UNIFIED.md"
+    },
+    "WHAT-IS-OPERATED.md": {
+      "bytes": 4088,
+      "sha256": "787068da03c66892be2f12767ae6fea49355447fe559121f7d6a90414a553921",
+      "raw_url": "https://raw.githubusercontent.com/de0la0cruz/context-memory-bridge/main/dumps/WHAT-IS-OPERATED.md"
+    },
+    "bot-and-room-context.json": {
+      "bytes": 41468,
+      "sha256": "7f138b037a80ceb7feb33deda113e8ccd8fbf84122e11f074d2cbeee5b6fda6b",
+      "raw_url": "https://raw.githubusercontent.com/de0la0cruz/context-memory-bridge/main/dumps/bot-and-room-context.json"
+    },
+    "fleet-inventory.json": {
+      "bytes": 7463,
+      "sha256": "18489bff9bdb5b7b2c83ba0435ff297523bd5127978688597597722e0b4d9b9a",
+      "raw_url": "https://raw.githubusercontent.com/de0la0cruz/context-memory-bridge/main/dumps/fleet-inventory.json"
+    },
+    "master-task-list-unified.json": {
+      "bytes": 33100,
+      "sha256": "6775c25dff1eb13097033cf466cbe940b7af9fa5cc0083eea8145e10ada91d5e",
+      "raw_url": "https://raw.githubusercontent.com/de0la0cruz/context-memory-bridge/main/dumps/master-task-list-unified.json"
+    },
+    "operating-model.json": {
+      "bytes": 2472,
+      "sha256": "729613d91b6152856dfc549dc745bd465c4da5f6ee93c88be232bccb61cd7436",
+      "raw_url": "https://raw.githubusercontent.com/de0la0cruz/context-memory-bridge/main/dumps/operating-model.json"
+    }
+  }
+}

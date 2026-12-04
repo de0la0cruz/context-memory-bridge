@@ -1,0 +1,9 @@
+{
+  "schema": "biolama.tasks/v1",
+  "app": "context-memory-bridge",
+  "tasks": [
+    {"id": "CMB-01", "title": "Build sanitized fleet context & memory bridge (MO, SOPs, Master Task List, How/What, Bot Context)", "status": "done"},
+    {"id": "CMB-02", "title": "Publish de0la0cruz/context-memory-bridge and link in GbotAR0/apps/context-memory-bridge + RHIZOME-BRIDGE.json", "status": "in_progress"},
+    {"id": "CMB-03", "title": "Sync across all 4 hosts (Studio, Mini, Air, Box) and delta-sync to iCloud Drive", "status": "in_progress"}
+  ]
+}
